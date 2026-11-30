@@ -15,7 +15,7 @@ rq==3.0.0
 rq-scheduler==0.14.0
 django-rq==4.2.0
 python-dateutil==4.0.0
-coverage==7.17.5
+coverage==7.18.0
 django_coverage_plugin==3.2.2
 django-debug-toolbar==8.0.0
 django-cprofile-middleware==1.0.5
