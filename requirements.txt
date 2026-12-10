@@ -23,6 +23,6 @@ django-redis==7.0.0
 phonenumbers==9.0.44
 PyYAML==6.0.4
 irclog2html==4.1.0
-pylint==4.1.4
+pylint==4.2.0
 pylint-django==2.8.0
 passlib==1.9.5
